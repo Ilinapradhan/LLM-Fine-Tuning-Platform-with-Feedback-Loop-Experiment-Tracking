@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+vllm
+transformers
+peft
+trl
+bitsandbytes
+mlflow
+psycopg2-binary
+sqlalchemy
+fschat
+rouge_score
+bert_score
+pydantic
+python-dotenv
+pandas
